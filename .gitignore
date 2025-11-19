@@ -4,6 +4,8 @@
 node_modules
 .pnp
 .pnp.js
+/api/node_modules
+pnpm-lock.yaml # <--- ADD THIS (If you don't want to track your lock file)
 
 # Local env files
 .env
@@ -14,6 +16,7 @@ node_modules
 
 # Testing
 coverage
+/api/coverage # <--- ADD THIS (To specifically ignore NestJS coverage files)
 
 # Turbo
 .turbo
@@ -26,6 +29,7 @@ coverage
 out/
 build
 dist
+/api/dist # <--- CRITICAL ADDITION (To ignore the NestJS compilation output)
 
 
 # Debug
